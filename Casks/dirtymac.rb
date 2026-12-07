@@ -1,6 +1,6 @@
 cask "dirtymac" do
-  version "1.4.7"
-  sha256 "db6b3d729c565b28ab43b4053da1d65886c8858f2b68a6701bacfca67b901120"
+  version "1.5.0"
+  sha256 "28107dedfecf25053115d470d3f042551497fcbb28b0a35c70c13d4b806dd66f"
 
   url "https://github.com/erenmalkoc/dirtymac/releases/download/v#{version}/dirtymac-#{version}.dmg"
   name "dirtymac"
